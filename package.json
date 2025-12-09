@@ -1,0 +1,15 @@
+{
+  "name": "monorepo-nextjs-turborepo",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "build": "turbo build",
+    "dev": "turbo dev",
+    "lint": "turbo lint",
+    "test": "npx fix-react2shell-next --dry-run --json",
+    "fix": "npx fix-react2shell-next --json"
+  },
+  "devDependencies": {
+    "turbo": "^2.0.0"
+  }
+}
